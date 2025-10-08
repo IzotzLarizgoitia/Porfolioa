@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portfolio - Desarrollador Multiplataforma</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0891b2',
+                        accent: '#6366f1',
+                        neutral: {
+                            50: '#f9fafb',
+                            600: '#4b5563'
+                        }
+                    },
+                    fontFamily: {
+                        'heading': ['Work Sans', 'sans-serif'],
+                        'body': ['Open Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="font-body text-neutral-600 bg-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-heading font-bold text-primary">
+                    Portfolio
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-neutral-600 hover:text-primary transition-colors">Inicio</a>
+                    <a href="#sobre-mi" class="text-neutral-600 hover:text-primary transition-colors">Sobre Mí</a>
+                    <a href="#proyectos" class="text-neutral-600 hover:text-primary transition-colors">Proyectos</a>
+                    <a href="#habilidades" class="text-neutral-600 hover:text-primary transition-colors">Habilidades</a>
+                    <a href="#contacto" class="text-neutral-600 hover:text-primary transition-colors">Contacto</a>
+                </div>
+                <button class="md:hidden text-neutral-600" onclick="toggleMenu()">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#inicio" class="block py-2 text-neutral-600 hover:text-primary">Inicio</a>
+                <a href="#sobre-mi" class="block py-2 text-neutral-600 hover:text-primary">Sobre Mí</a>
+                <a href="#proyectos" class="block py-2 text-neutral-600 hover:text-primary">Proyectos</a>
+                <a href="#habilidades" class="block py-2 text-neutral-600 hover:text-primary">Habilidades</a>
+                <a href="#contacto" class="block py-2 text-neutral-600 hover:text-primary">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/10 to-accent/10 pt-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <img src="/profil/jugador_945.jpg" 
+                     alt="Foto de perfil" 
+                     class="w-32 h-32 rounded-full mx-auto mb-6 shadow-lg">
+            </div>
+            <h1 class="text-4xl md:text-6xl font-heading font-bold text-neutral-600 mb-6">
+                Hola, soy <span class="text-primary">Izotz Barrondo</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-neutral-600 mb-8 max-w-3xl mx-auto leading-relaxed">
+                Desarrollador Multiplataforma especializado en crear experiencias digitales excepcionales
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#proyectos" class="bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+                    Ver Mis Proyectos
+                </a>
+                <a href="#contacto" class="border-2 border-primary text-primary px-8 py-3 rounded-lg font-medium hover:bg-primary hover:text-white transition-colors">
+                    Contáctame
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre-mi" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-neutral-600 mb-4">
+                    Sobre Mí
+                </h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="/profil/porfolio.png" 
+                         alt="Desarrollando" 
+                         class="rounded-lg shadow-lg">
+                </div>
+                <div>
+                    <h3 class="text-2xl font-heading font-semibold text-accent mb-6">
+                        Desarrollador Apasionado por la Tecnología
+                    </h3>
+                    <p class="text-neutral-600 mb-6 leading-relaxed">
+                        Con más de 3 años de experiencia en desarrollo web, me especializo en crear aplicaciones 
+                        modernas y funcionales. Mi pasión por la tecnología me impulsa a estar siempre aprendiendo 
+                        y adoptando las últimas tendencias del desarrollo.
+                    </p>
+                    <p class="text-neutral-600 mb-6 leading-relaxed">
+                        Me enfoco en escribir código limpio, escalable y mantenible, siempre pensando en la 
+                        experiencia del usuario final. Disfruto trabajando en equipo y enfrentando nuevos desafíos.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">Java</span>
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">MySQL</span>
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm">HTML5 y CSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="py-20 bg-neutral-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-neutral-600 mb-4">
+                    Mis Proyectos
+                </h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-neutral-600 max-w-2xl mx-auto">
+                    Aquí puedes ver algunos de mis proyectos más destacados
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                    <div class="relative overflow-hidden">
+                        <img src="/profil/iberlanda.jpg" 
+                             alt="Iberlanda app" 
+                             class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="text-white text-center">
+                                <i class="fas fa-external-link-alt text-2xl mb-2"></i>
+                                <p class="font-medium">Ver Proyecto</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-heading font-semibold text-neutral-600 mb-3">Iberlanda App</h3>
+                        <p class="text-neutral-600 mb-4">
+                            Aplicación de destinada a guardar datos sobre los jugadores del iberlanda tanto en entrenamientos como en partidos.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">Java</span>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">SQL database</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                    <div class="relative overflow-hidden">
+                        <img src="/profil/PollosHermanos_logo.png" 
+                             alt="Weather App" 
+                             class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                            <div class="text-white text-center">
+                                <i class="fas fa-external-link-alt text-2xl mb-2"></i>
+                                <p class="font-medium">Ver Proyecto</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-heading font-semibold text-neutral-600 mb-3">Pollos Hermanos</h3>
+                        <p class="text-neutral-600 mb-4">
+                            Aplicación sobre una cadena de restaurantes de venta de comida donde podras ver los pedidos.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">HTML5</span>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">JavaScript</span>
+                            <span class="bg-accent/10 text-accent px-2 py-1 rounded text-xs">CSS3</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="habilidades" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-neutral-600 mb-4">
+                    Mis Habilidades
+                </h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+                <!-- Frontend -->
+                <div class="text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-code text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-semibold text-neutral-600 mb-3">Frontend</h3>
+                    <ul class="text-neutral-600 space-y-2">
+                        <li>HTML5 & CSS3</li>
+                        <li>Java</li>
+                        <li>React & Vue.js</li>
+                        
+                    </ul>
+                </div>
+
+                <!-- Backend -->
+                
+
+                <!-- Database -->
+                <div class="text-center">
+                    <div class="bg-primary/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-database text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-semibold text-neutral-600 mb-3">Base de Datos</h3>
+                    <ul class="text-neutral-600 space-y-2">
+                        
+                        <li>FireBase</li>
+                        <li>MySQL</li>
+                        <li>MariaDB</li>
+                    </ul>
+                </div>
+
+                <!-- Tools -->
+                <div class="text-center">
+                    <div class="bg-accent/10 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tools text-accent text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-heading font-semibold text-neutral-600 mb-3">Herramientas</h3>
+                    <ul class="text-neutral-600 space-y-2">
+                        <li>Git & GitHub</li>
+                        <li>Eclipse</li>
+                        <li>VSC</li>
+                        <li>Xampp</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 bg-neutral-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-neutral-600 mb-4">
+                    Contáctame
+                </h2>
+                <div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+                <p class="text-neutral-600 max-w-2xl mx-auto">
+                    ¿Tienes un proyecto en mente? Me encantaría escuchar sobre él
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-heading font-semibold text-neutral-600 mb-6">
+                        Información de Contacto
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium text-neutral-600">Email</p>
+                                <p class="text-neutral-600">izotzbarr@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium text-neutral-600">Teléfono</p>
+                                <p class="text-neutral-600">+34 688 73 54 50</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="font-medium text-neutral-600">Ubicación</p>
+                                <p class="text-neutral-600">Ugao-Miraballes,Bizkaia,España</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Social Links -->
+                    <div class="mt-8">
+                        <h4 class="text-lg font-heading font-semibold text-neutral-600 mb-4">Sígueme</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="nombre" class="block text-sm font-medium text-neutral-600 mb-2">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-neutral-600 mb-2">Email</label>
+                            <input type="email" id="email" name="email" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="asunto" class="block text-sm font-medium text-neutral-600 mb-2">Asunto</label>
+                            <input type="text" id="asunto" name="asunto" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="mensaje" class="block text-sm font-medium text-neutral-600 mb-2">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" 
+                                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" 
+                                class="w-full bg-primary text-white py-3 px-6 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-600 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Izotz Barrondo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu if open
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Add active class to navigation links based on scroll position
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-primary');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
